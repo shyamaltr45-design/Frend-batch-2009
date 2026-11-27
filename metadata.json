@@ -1,0 +1,6 @@
+{
+  "name": "FRIENDZONE",
+  "description": "A modern, real-time social messaging and group chat application with private chats, media sharing, PWA support, and a secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

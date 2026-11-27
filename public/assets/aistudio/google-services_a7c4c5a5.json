@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "683248089708",
+    "firebase_url": "https://fashion-hub-658bb-default-rtdb.firebaseio.com",
+    "project_id": "fashion-hub-658bb",
+    "storage_bucket": "fashion-hub-658bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:683248089708:android:7c2aea7db4f0dbe052b649",
+        "android_client_info": {
+          "package_name": "Badarpur.Dice"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "683248089708-thnqrr0a6b3o7j7kei90prmprj467gbi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7KmgxT_sPCCIiyVJn3dRtKt_z_G8Hvl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "683248089708-thnqrr0a6b3o7j7kei90prmprj467gbi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
